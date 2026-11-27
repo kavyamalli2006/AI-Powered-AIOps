@@ -11,3 +11,4 @@ venv/
 
 .DS_Store
 .vscode/
+ml/models/anomaly_model_backup.pkl
